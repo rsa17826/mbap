@@ -3,3 +3,8 @@ __pycache__
 .venv
 *.log
 fuzz_output
+*.7z
+*.zip
+**/__pycache__
+**/__pycache__/**
+.ruff_cache
